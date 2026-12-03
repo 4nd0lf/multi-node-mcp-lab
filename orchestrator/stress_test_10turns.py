@@ -16,7 +16,7 @@ llm = LLM(
 )
 
 server_params = {
-    "url": os.getenv("PI_MCP_URL", "http://4nd0lfpi:8000/mcp"),
+    "url": os.getenv("PI_MCP_URL", "http://localhost:8000/mcp"),
     "transport": "streamable-http",
 }
 
