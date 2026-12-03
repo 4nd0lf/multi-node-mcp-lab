@@ -15,7 +15,7 @@ llm = LLM(
 )
 
 telemetry_params = {
-    "url": os.getenv("PI_TELEMETRY_URL", "http://4nd0lfpi:8001/mcp"),
+    "url": os.getenv("PI_TELEMETRY_URL", "http://localhost:8001/mcp"),
     "transport": "streamable-http",
 }
 
