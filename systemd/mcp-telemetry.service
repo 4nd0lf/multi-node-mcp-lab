@@ -1,0 +1,16 @@
+[Unit]
+Description=Pi 500 Read-Only Cluster Telemetry MCP Server
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=mcp-runner
+Group=mcp-runner
+WorkingDirectory=/opt/mcp-lab/servers/cluster-telemetry
+ExecStart=/opt/mcp-lab/servers/cluster-telemetry/.venv/bin/python /opt/mcp-lab/servers/cluster-telemetry/server.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

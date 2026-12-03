@@ -1,0 +1,2 @@
+[Service]
+Environment="WINDOWS_OLLAMA_URL=http://<WINDOWS_TAILSCALE_IP>:11434"
